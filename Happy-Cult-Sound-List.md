@@ -1,7 +1,13 @@
 ## Music & Ambience
+
+### Priority
 - Supernatural indie pop that belongs in a cult house party (Gregorian chants?)
     - 30 second loop, and a "last 10 second" stinger
     - Chimes/bells
+- Victory music (5 seconds)
+
+### Non Priority
+- Failure music (5 seconds)
 
 ## Feedback Sounds
 ### Priority
