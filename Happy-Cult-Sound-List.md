@@ -21,4 +21,3 @@
 - Banish/disappearance sound for all creatures (puff of smoke?)
 ### Non-priority
 - Transformation sound for Cultist/Werewolf
-- 
