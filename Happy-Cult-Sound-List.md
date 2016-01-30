@@ -9,5 +9,5 @@
 - Fail on symbol sound
 
 # Character Sounds
-Summon Sound for Evil Creature
-Summon Sound for Good Creature
+- Summon Sound for Evil Creature
+- Summon Sound for Good Creature
