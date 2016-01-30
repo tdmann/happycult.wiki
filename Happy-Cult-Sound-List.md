@@ -25,6 +25,8 @@
 ### Priority
 - Summon Sound for Evil Creature
 - Summon Sound for Good Creature
+- Overlord joyful deep chuckle (think Santa Claus but evil)
+- Overlord harumph (dissatisfaction)
 
 ### Non-priority
 - Banish/disappearance sound for all creatures (puff of smoke?)
