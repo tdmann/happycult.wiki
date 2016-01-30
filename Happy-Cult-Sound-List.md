@@ -9,9 +9,9 @@
 - Chime for new symbol
 - Succeed on symbol sound
 - Fail on symbol sound
-- Button interact sound
 
 ### Non-priority
+- Button interact sound
 - Item pickup/drop sounds
 
 
@@ -19,7 +19,7 @@
 ### Priority
 - Summon Sound for Evil Creature
 - Summon Sound for Good Creature
-- Banish/disappearance sound for all creatures (puff of smoke?)
 
 ### Non-priority
+- Banish/disappearance sound for all creatures (puff of smoke?)
 - Transformation sound for Cultist/Werewolf
