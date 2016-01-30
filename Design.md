@@ -8,5 +8,10 @@ Player must perform a series of incantations to summon a deity to the beat of th
 * There must always be a minimum of two cultists linked in order to successfully perform an incantation
 * Player's cultist must be on a star point to successfully perform an incantation
 
+### Extra Rules
+* Demon cannot stand by Salt
+* Werewolf cannot stand by Silver
+* Angel cannot stand by 
+
 ### Possible Ideas
 * Summoning by surrounding a slot?
