@@ -29,3 +29,6 @@
 ### Non-priority
 - Banish/disappearance sound for all creatures (puff of smoke?)
 - Transformation sound for Cultist/Werewolf
+
+### Super low priority
+- Yay/Aww SFX for each Cultist (human), Werewolf, Angel, Demon
