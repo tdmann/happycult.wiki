@@ -8,3 +8,5 @@ Player must perform a series of incantations to summon a deity to the beat of th
 * There must always be a minimum of two cultists linked in order to successfully perform an incantation
 * Player's cultist must be on a star point to successfully perform an incantation
 
+### Possible Ideas
+* Summoning by surrounding a slot?
