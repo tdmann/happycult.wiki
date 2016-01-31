@@ -11,21 +11,14 @@ Player must perform a series of incantations (symbols) to summon a creature to t
 * Player's cultist must be on a star point to successfully perform an incantation
 
 ### Playthrough
-1. You start with 1 Cultist and draw a triangle. 
+1. You start with 1 Cultist and draw a triangle, summoning another cultist.
 2. When a Triangle
 
 ### Symbols
-* Sol - 
-* Mercerius - 
-* Venus - 
-* Luna - 
-* Terra - 
-* Mars - 
-* Jupiter - 
-* Saturnus - 
-* Uranus - 
-* Neptunus - 
-* Pluto - 
+* N - Demon
+* Star - Angel
+* Half moon - Werewolf
+* Winged H - Fairy
 
 ### Extra Rules
 * Demon cannot stand by Salt
